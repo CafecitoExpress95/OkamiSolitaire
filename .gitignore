@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+.pnpm-store/
+dist/
+.vite/
+coverage/
+*.log
+.DS_Store
+
